@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+*.pyc
+static/generated_image_*.png
+.env
+*.egg-info/
+.DS_Store
